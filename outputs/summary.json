@@ -1,0 +1,16 @@
+{
+  "data": "Synthetic NGSIM-format benchmark (seed 7) - not field data",
+  "vehicles": 1636,
+  "rows": 693830,
+  "overlap_encounters_excluded": 23,
+  "encounters": 3042,
+  "conflicts": 145,
+  "by_type": {
+    "rear-end": 115,
+    "lane-change": 15,
+    "crossing": 15
+  },
+  "ttc_below_1s": 27,
+  "median_ttc": 1.27,
+  "median_pet": 1.7
+}
